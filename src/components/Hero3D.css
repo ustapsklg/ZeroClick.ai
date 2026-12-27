@@ -1,0 +1,28 @@
+.hero-3d-bg-canvas {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100vw;
+  height: 100vh;
+  min-height: 700px;
+  max-width: 1600px;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.85;
+  overflow: hidden;
+}
+
+.hero-3d-bg-canvas canvas {
+  width: 100% !important;
+  height: 100% !important;
+  pointer-events: none;
+  outline: none;
+}
+
+@media (max-width: 768px) {
+  .hero-3d-bg-canvas {
+    opacity: 0.6;
+    height: 80vh;
+  }
+}
